@@ -1,0 +1,33 @@
+{
+  "item": {
+    "id": "com.setcount.band",
+    "restype": "quick_app",
+    "name": "Sert",
+    "description": "Sert 是一款为力量训练场景设计的手环小工具，解决健身时\"记不清练到第几组\"\"组间休息全凭感觉\"两个高频痛点。\n点一下即记录一组，组数自动累计，同时立刻开始组间休息倒计时；到点以连续振动提醒，无需掏出手机。支持卧推、深蹲、硬拉等常见动作分类计数，休息时长可临时增减或直接跳过；训练结束后自动汇总本次组数、总用时与平均间歇，历史记录可在手环上随时回看。",
+    "preview": [
+      "media/微信图片_20261130163804_13083_2.jpg",
+      "media/微信图片_20261130163803_13082_2.jpg",
+      "media/微信图片_20261130163805_13084_2.jpg",
+      "media/微信图片_20261130163806_13086_2.jpg",
+      "media/微信图片_20261130163805_13085_2.jpg",
+      "media/微信图片_20261130163802_13081_2.jpg"
+    ],
+    "icon": "media/icon-192.png",
+    "cover": "media/微信图片_20261130161301_31_1.jpg",
+    "author": [
+      {
+        "name": "MolTor",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9": {
+      "version": "1.1.5",
+      "file_name": "downloads/setcount-v1.1.5-debug.rpk",
+      "versionCode": 15
+    }
+  },
+  "ext": {}
+}
